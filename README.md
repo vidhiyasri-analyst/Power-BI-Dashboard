@@ -1,5 +1,7 @@
 # Power BI Management Dashboard & MIS
 
+![Blinkit Dashboard](power%20bi.jpg)
+
 ## 📌 Project Overview
 Management dashboard for business decision-making using Sales, Orders & Customer data. Built to help managers track KPIs, sales trends, and customer behaviour in one view.
 
